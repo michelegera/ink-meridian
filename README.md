@@ -15,6 +15,7 @@ a distinct palette role.*
 | Tool | Scheme | Install path |
 | --- | --- | --- |
 | [bat](bat/) | TextMate `.tmTheme` | `~/.config/bat/themes/` |
+| [crush](crush/) | theme JSON | `~/.config/crush/themes/` |
 | [eza](eza/) | `theme.yml` | `~/.config/eza/` |
 | [fzf](fzf/) | `fzf.conf` | `~/.config/fzf/` |
 | [ghostty](ghostty/) | `config` | `~/.config/ghostty/` |
@@ -33,10 +34,11 @@ covering installation and verification.
 ```bash
 cd /path/to/ink-meridian
 
-mkdir -p ~/.config/bat/themes ~/.config/eza ~/.config/fzf ~/.config/ghostty ~/.config/zed \
+mkdir -p ~/.config/bat/themes ~/.config/crush/themes ~/.config/eza ~/.config/fzf ~/.config/ghostty ~/.config/zed \
          ~/.config/lazygit ~/.config/nvim/colors ~/.config/opencode/themes ~/.config/tuicr/themes
 
 cp "bat/Ink Meridian.tmTheme" ~/.config/bat/themes/
+cp crush/ink-meridian.json    ~/.config/crush/themes/
 cp eza/theme.yml            ~/.config/eza/theme.yml
 cp fzf/fzf.conf             ~/.config/fzf/fzf.conf
 cp ghostty/config           ~/.config/ghostty/config
@@ -58,6 +60,7 @@ cp lazygit/config.yml ~/.config/lazygit/config.yml   # only if you have no confi
 Then pick it up:
 
 - **bat** — add `--theme="Ink Meridian"` to `~/.config/bat/config`, then `bat cache --build`
+- **crush** — set `options.tui.active_theme` to `"ink-meridian"` in `~/.config/crush/crush.json`, or pick it from the Themes dialog (`Ctrl+P`); see [crush/README.md](crush/README.md)
 - **opencode** — set the theme name in `~/.config/opencode/cli.json` (v2) or `~/.config/opencode/tui.json`; see [opencode/README.md](opencode/README.md)
 - **zed** — open Theme Selector (`Cmd+K Cmd+T`) and pick **Ink Meridian Dark** or **Ink Meridian Light**
 - **neovim** — add `vim.cmd.colorscheme("ink-meridian")` to `~/.config/nvim/init.lua`, then `:colorscheme ink-meridian`
@@ -129,6 +132,7 @@ need a distinct background.
 ```
 .
 ├── bat/          Ink Meridian.tmTheme
+├── crush/        ink-meridian.json
 ├── eza/          theme.yml
 ├── fzf/          fzf.conf
 ├── ghostty/      config
