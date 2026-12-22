@@ -21,6 +21,7 @@ a distinct palette role.*
 | [ghostty](ghostty/) | `config` | `~/.config/ghostty/` |
 | [lazygit](lazygit/) | `config.yml` | `~/.config/lazygit/` |
 | [neovim](neovim/) | Lua colourscheme | `~/.config/nvim/colors/` |
+| [OpenChamber](openchamber/) | theme JSON pair | `~/.config/openchamber/themes/` |
 | [opencode](opencode/) | theme JSON | `~/.config/opencode/themes/` |
 | [tmux](tmux/) | `tmux.conf` | source from `~/.config/tmux/tmux.conf` |
 | [zed](zed/)       | theme JSON | `~/.config/zed/themes/` |
@@ -35,7 +36,8 @@ covering installation and verification.
 cd /path/to/ink-meridian
 
 mkdir -p ~/.config/bat/themes ~/.config/crush/themes ~/.config/eza ~/.config/fzf ~/.config/ghostty ~/.config/zed \
-         ~/.config/lazygit ~/.config/nvim/colors ~/.config/opencode/themes ~/.config/tuicr/themes
+         ~/.config/lazygit ~/.config/nvim/colors ~/.config/openchamber/themes \
+         ~/.config/opencode/themes ~/.config/tuicr/themes
 
 cp "bat/Ink Meridian.tmTheme" ~/.config/bat/themes/
 cp crush/ink-meridian.json    ~/.config/crush/themes/
@@ -43,6 +45,8 @@ cp eza/theme.yml            ~/.config/eza/theme.yml
 cp fzf/fzf.conf             ~/.config/fzf/fzf.conf
 cp ghostty/config           ~/.config/ghostty/config
 cp neovim/colors/ink-meridian.lua ~/.config/nvim/colors/
+cp openchamber/ink-meridian-dark.json  ~/.config/openchamber/themes/
+cp openchamber/ink-meridian-light.json ~/.config/openchamber/themes/
 cp opencode/ink-meridian.json ~/.config/opencode/themes/
 cp zed/ink-meridian.json      ~/.config/zed/themes/
 cp tuicr/ink-meridian.toml      ~/.config/tuicr/themes/
@@ -61,6 +65,7 @@ Then pick it up:
 
 - **bat** — add `--theme="Ink Meridian"` to `~/.config/bat/config`, then `bat cache --build`
 - **crush** — set `options.tui.active_theme` to `"ink-meridian"` in `~/.config/crush/crush.json`, or pick it from the Themes dialog (`Ctrl+P`); see [crush/README.md](crush/README.md)
+- **OpenChamber** — open Settings → Appearance and pick **Ink Meridian** in the dark and light dropdowns; see [openchamber/README.md](openchamber/README.md)
 - **opencode** — set the theme name in `~/.config/opencode/cli.json` (v2) or `~/.config/opencode/tui.json`; see [opencode/README.md](opencode/README.md)
 - **zed** — open Theme Selector (`Cmd+K Cmd+T`) and pick **Ink Meridian Dark** or **Ink Meridian Light**
 - **neovim** — add `vim.cmd.colorscheme("ink-meridian")` to `~/.config/nvim/init.lua`, then `:colorscheme ink-meridian`
@@ -138,6 +143,7 @@ need a distinct background.
 ├── ghostty/      config
 ├── lazygit/      config.yml
 ├── neovim/       colors/ink-meridian.lua
+├── openchamber/  ink-meridian-dark.json, ink-meridian-light.json
 ├── opencode/     ink-meridian.json
 ├── screenshots/  zed-typescript.png
 ├── tmux/         tmux.conf
